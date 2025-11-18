@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1763454691706",
+    "userId": "1763454355835",
+    "trainId": "1763454545450",
+    "trainNumber": "1",
+    "trainName": "abhi-train",
+    "source": "hyderabad",
+    "destination": "nalgondata",
+    "departureTime": "10:00",
+    "arrivalTime": "11:00",
+    "travelDate": "2025-11-18",
+    "passengers": [
+      {
+        "name": "evy",
+        "age": "12",
+        "gender": "male",
+        "berthPreference": "side-lower"
+      }
+    ],
+    "totalPrice": 1000,
+    "status": "cancelled",
+    "bookingDate": "2025-11-18T08:31:31.706Z",
+    "cancelledAt": "2025-11-18T08:33:20.703Z"
+  }
+]
